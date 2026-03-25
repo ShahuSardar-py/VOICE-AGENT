@@ -1,0 +1,15 @@
+export const FIELD_DEFS = [
+  { id: 'name',            label: 'Full Name' },
+  { id: 'email',           label: 'Email Address' },
+  { id: 'phone',           label: 'Phone Number' },
+  { id: 'location',        label: 'Location' },
+  { id: 'experience',      label: 'Years of Experience' },
+  { id: 'current_role',    label: 'Current Role' },
+  { id: 'current_company', label: 'Current Company' },
+  { id: 'skills',          label: 'Key Skills' },
+  { id: 'notice_period',   label: 'Notice Period' },
+  { id: 'expected_salary', label: 'Expected Salary' },
+  { id: 'education',       label: 'Education' },
+  { id: 'reason_change',   label: 'Reason for Change' },
+  { id: 'linkedin',        label: 'LinkedIn Profile' },
+];
